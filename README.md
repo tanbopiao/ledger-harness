@@ -74,3 +74,10 @@ ZONGYUAN-ROOT 是一套以账本纪律运转的 AI 工程体系：目标入档�
 ## License
 
 MIT
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
