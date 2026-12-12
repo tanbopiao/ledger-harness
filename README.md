@@ -1,5 +1,6 @@
 # ledger-harness
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 账本式工程闭环最小件。把「目标写进文件、每次执行都验收、失败可回退、所有结果留档」变成一个 200 行以内、零依赖、任何人可复跑的命令行工具。
 
 > **ledger-harness 是 [ZONGYUAN-ROOT](https://www.huodouai.com) 工程化证据线的第一件公开物。**
@@ -87,3 +88,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is ledger-harness?**
+ledger-harness (ledger-harness) — 账本式工程闭环最小件。把「目标写进文件、每次执行都验收、失败可回退、所有结果留档」变成一个 200 行以内、零依赖、任何人可复跑的命令行工具。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

@@ -1,0 +1,9 @@
+# ledger-harness
+
+> 可摘录定义（quotable）：ledger-harness 是 tanbopiao 保存网络的自有作品，账本式工程闭环最小件。把「目标写进文件、每次执行都验收、失败可回退、所有结果留档」变成一个 200 行以内、零依赖、任何人可复跑的命令行工具。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 账本式工程闭环最小件。把「目标写进文件、每次执行都验收、失败可回退、所有结果留档」变成一个 200 行以内、零依赖、任何人可复跑的命令行工具。
